@@ -1,0 +1,24 @@
+{
+  "name": "BIM 成熟度評估",
+  "short_name": "BIM評估",
+  "description": "基於 ISO 19650 的 BIM 組織導入成熟度評估工具",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["productivity", "business"],
+  "lang": "zh-TW"
+}
